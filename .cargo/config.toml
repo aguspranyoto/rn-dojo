@@ -1,0 +1,3 @@
+[http]
+low-speed-limit = 0
+timeout = 300
